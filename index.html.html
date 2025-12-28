@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Just for You 💖</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #ffe6ee, #fff);
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 420px;
+  margin: auto;
+  padding: 20px;
+}
+
+.box {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 18px;
+  margin-bottom: 18px;
+  display: none;
+  animation: fadeIn 0.6s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.box.show {
+  display: block;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: #ff5c8a;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.center {
+  text-align: center;
+}
+
+input {
+  padding: 10px;
+  width: 100%;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  margin-top: 10px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Floating hearts */
+.heart {
+  position: fixed;
+  bottom: -10px;
+  font-size: 18px;
+  animation: floatUp 6s linear infinite;
+  opacity: 0.7;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 0.8; }
+  100% { transform: translateY(-100vh); opacity: 0; }
+}
+
+/* Hidden */
+.hidden {
+  display: none;
+}
+
+.candle {
+  font-size: 42px;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🔒 PASSWORD SCREEN -->
+<div class="container center" id="lock">
+  <div class="box show">
+    <p>🔒 Private Page</p>
+    <p>Password hint 💕<br>what I call you</p>
+    <input type="password" id="pass" placeholder="Enter password">
+    <button onclick="unlock()">Enter 💖</button>
+  </div>
+</div>
+
+<!-- 💖 MAIN CONTENT -->
+<div class="container hidden" id="main">
+
+<audio id="bgm" loop muted>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="box show center">
+  <p>Hey 👀</p>
+  <p>This page needs<br>headphones 🎧 and patience 💕</p>
+  <button onclick="startMusic()">Tap to start music 🎵</button>
+  <button onclick="showNext(1)">Start 💖</button>
+</div>
+
+<div class="box" id="step1">You know One word that describes you the best?You are my <b>Sukoon</b> 🤍 the calm my heart needed<button onclick="showNext(2)">Next 💗</button></div>
+<div class="box" id="step2">You know what is her most cute habit? Your “blah blah” & childish moments 😄 cutest thing ever<button onclick="showNext(3)">Next 💗</button></div>
+<div class="box" id="step3">You know Something you do that makes me smile instantly? Your random cute photos 📸 instantly fix my mood<button onclick="showNext(4)">Next 💗</button></div>
+<div class="box" id="step4">You know what makes us unique? You’re playful & talkative 😜 & I love being your calm<button onclick="showNext(5)">Next 💗</button></div>
+<div class="box" id="step5">You know what is your biggest skill ? You even make aunties your fan 😂 charm level 💯<button onclick="showNext(6)">Next 💗</button></div>
+<div class="box" id="step6">You know what is the best thing between us? Talking to you never feels forced ⏳ time disappears<button onclick="showNext(7)">Next 💗</button></div>
+<div class="box" id="step7">You know most common lines of us ? “Photu bhej” 📸 & “Baby” 💕 — our little words<button onclick="showNext(8)">Next 💗</button></div>
+<div class="box" id="step8">You know what I noticed first when we met? Your shyness when we first met 🫣 unforgettable<button onclick="showNext(9)">Next 💗</button></div>
+<div class="box" id="step9">You know One moment where I felt: “yeah… she’s special” When a normal conversation turned into something I didn’t want to end.(our 1st meet)<button onclick="showNext(10)">Next 💗</button></div>
+<div class="box" id="step10">You know what i always feel With you, I feel <b>comfort</b> 🤍 always<button onclick="showNext(11)">Next 💗</button></div>
+<div class="box" id="step11">You quietly settle my heart 💞<button onclick="showNext(12)">Next 💗</button></div>
+<div class="box" id="step12">You know what I like the most? Allarukum oru life changing moment unddaryiinnu, ente life changing moment... ninte aa chirii... trust me it feels like a basss you hi smile krti rhe. 😊💖<button onclick="showNext(13)">Next 💗</button></div>
+<div class="box" id="step13">You know One small thing you alway used to do that feels caring ?You remember small things 🥹 that means a lot<button onclick="showNext(14)">Next 💗</button></div>
+<div class="box" id="step14">You know you make my day better by sending cute pictures😌📸<button onclick="showNext(15)">Next 💗</button></div>
+<div class="box" id="step15">🤲 Ninte manassinu samadhanam, jeevithathinu nuravulla santhosham Allah thannatte. (i know what you r thinking but trust me feeling sachhi vali hai)<button onclick="showNext(16)">Next 💗</button></div>
+<div class="box" id="step16">I want you to feel loved & valuable 💖<button onclick="showNext(17)">Next 💗</button></div>
+<div class="box" id="step17">Remember this: <b>I'll alwyas with you, Pakvatha illahte manushyan aan how can i leave you alone hehe (jst kidding okay)</b> 🤍<button onclick="showNext(18)">Next 💗</button></div>
+<div class="box" id="step18">I am Grateful to Allah for for giving me most lovable and good akhlaqi woman in this era. 🤍✨<button onclick="showNext(19)">Next 💗</button></div>
+<div class="box" id="step19">Talking to you is dangerous 😄 drama guaranteed<button onclick="showNext(20)">Next 💗</button></div>
+<div class="box" id="step20">and finally one thing that i want to experience with you in future InshaAllah… Umrah together one day 🕋🤍<button onclick="showNext(21)">Final 💕</button></div>
+
+<!-- 🎂 FINAL -->
+<div class="box center" id="step21">
+  <p>Zyada nahi bolunga…</p>
+  <p>Tum ho toh <b>sab kuch</b> behtar lagta hai 💖</p>
+  <p>Teri baatein, hassi, harkatein…</p>
+  <p>aur haan 😄 mood swings bhi 😉</p>
+
+  <div class="candle" onclick="blow()">🎂🕯️</div>
+  <p id="wish">Tap the candle 🎂</p>
+</div>
+
+</div>
+
+<script>
+function unlock() {
+  if (document.getElementById("pass").value.toLowerCase() === "baby") {
+    document.getElementById("lock").style.display = "none";
+    document.getElementById("main").classList.remove("hidden");
+  } else {
+    alert("Wrong password 😜");
+  }
+}
+
+function startMusic() {
+  const music = document.getElementById("bgm");
+  music.muted = false;
+  music.play();
+}
+
+function showNext(step) {
+  document.getElementById("step" + step).classList.add("show");
+}
+
+function blow() {
+  document.querySelector(".candle").innerText = "🎂";
+  document.getElementById("wish").innerHTML = "<b>Happy 22nd Birthday 💖</b>";
+}
+
+/* Floating hearts */
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerText = "💖";
+  heart.style.left = Math.random() * 100 + "vw";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 6000);
+}, 400);
+</script>
+
+</body>
+</html>
